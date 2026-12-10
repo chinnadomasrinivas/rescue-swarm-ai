@@ -1,0 +1,16 @@
+.env
+.env.*
+node_modules/
+dist/
+coverage/
+tmp/
+temp/
+*.tmp
+*.swp
+*.log
+*.pem
+*.key
+playwright-report/
+test-results/
+supabase/.temp/
+supabase/.branches/
